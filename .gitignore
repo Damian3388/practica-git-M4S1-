@@ -1,2 +1,5 @@
-node_modules/ 
+.vscode/
+*.log
+node_modules/
+config.local.js
 .env
